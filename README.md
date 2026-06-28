@@ -9,7 +9,6 @@ A simple and beginner-friendly **Expense Tracker** built using **HTML, CSS, and 
 * Add an expense name and amount.
 * Display all added expenses.
 * Automatically calculate the total expense.
-* Clean Barbie pink themed user interface.
 * Beginner-friendly code with simple JavaScript.
 
 ---
